@@ -1,0 +1,212 @@
+[
+  {
+    "q": "Audit archive window = 30 days @ r1",
+    "a": "supported",
+    "ids": [
+      "e0-a"
+    ]
+  },
+  {
+    "q": "Audit archive window = 60 days @ r1",
+    "a": "contradicted",
+    "ids": [
+      "e0-a"
+    ]
+  },
+  {
+    "q": "Audit archive window = 30 days @ r2",
+    "a": "conflicting evidence",
+    "ids": [
+      "e0-b",
+      "e0-c"
+    ]
+  },
+  {
+    "q": "Audit archive window = 60 days @ r2",
+    "a": "conflicting evidence",
+    "ids": [
+      "e0-b",
+      "e0-c"
+    ]
+  },
+  {
+    "q": "Audit archive window = 30 days @ r3",
+    "a": null,
+    "ids": []
+  },
+  {
+    "q": "Audit seat count = 80 @ r1",
+    "a": "supported",
+    "ids": [
+      "e1-a"
+    ]
+  },
+  {
+    "q": "Audit seat count = 90 @ r1",
+    "a": "contradicted",
+    "ids": [
+      "e1-a"
+    ]
+  },
+  {
+    "q": "Audit seat count = 80 @ r2",
+    "a": "conflicting evidence",
+    "ids": [
+      "e1-b",
+      "e1-c"
+    ]
+  },
+  {
+    "q": "Audit seat count = 90 @ r2",
+    "a": "conflicting evidence",
+    "ids": [
+      "e1-b",
+      "e1-c"
+    ]
+  },
+  {
+    "q": "Audit seat count = 80 @ r3",
+    "a": null,
+    "ids": []
+  },
+  {
+    "q": "Audit file quota = 2 gb @ r1",
+    "a": "supported",
+    "ids": [
+      "e2-a"
+    ]
+  },
+  {
+    "q": "Audit file quota = 3 gb @ r1",
+    "a": "contradicted",
+    "ids": [
+      "e2-a"
+    ]
+  },
+  {
+    "q": "Audit file quota = 2 gb @ r2",
+    "a": "conflicting evidence",
+    "ids": [
+      "e2-b",
+      "e2-c"
+    ]
+  },
+  {
+    "q": "Audit file quota = 3 gb @ r2",
+    "a": "conflicting evidence",
+    "ids": [
+      "e2-b",
+      "e2-c"
+    ]
+  },
+  {
+    "q": "Audit file quota = 2 gb @ r3",
+    "a": null,
+    "ids": []
+  },
+  {
+    "q": "Audit sync interval = 10 minutes @ r1",
+    "a": "supported",
+    "ids": [
+      "e3-a"
+    ]
+  },
+  {
+    "q": "Audit sync interval = 20 minutes @ r1",
+    "a": "contradicted",
+    "ids": [
+      "e3-a"
+    ]
+  },
+  {
+    "q": "Audit sync interval = 10 minutes @ r2",
+    "a": "conflicting evidence",
+    "ids": [
+      "e3-b",
+      "e3-c"
+    ]
+  },
+  {
+    "q": "Audit sync interval = 20 minutes @ r2",
+    "a": "conflicting evidence",
+    "ids": [
+      "e3-b",
+      "e3-c"
+    ]
+  },
+  {
+    "q": "Audit sync interval = 10 minutes @ r3",
+    "a": null,
+    "ids": []
+  },
+  {
+    "q": "Audit renewal month = june @ r1",
+    "a": "supported",
+    "ids": [
+      "e4-a"
+    ]
+  },
+  {
+    "q": "Audit renewal month = july @ r1",
+    "a": "contradicted",
+    "ids": [
+      "e4-a"
+    ]
+  },
+  {
+    "q": "Audit renewal month = june @ r2",
+    "a": "conflicting evidence",
+    "ids": [
+      "e4-b",
+      "e4-c"
+    ]
+  },
+  {
+    "q": "Audit renewal month = july @ r2",
+    "a": "conflicting evidence",
+    "ids": [
+      "e4-b",
+      "e4-c"
+    ]
+  },
+  {
+    "q": "Audit renewal month = june @ r3",
+    "a": null,
+    "ids": []
+  },
+  {
+    "q": "Audit desk location = hall a @ r1",
+    "a": "supported",
+    "ids": [
+      "e5-a"
+    ]
+  },
+  {
+    "q": "Audit desk location = hall b @ r1",
+    "a": "contradicted",
+    "ids": [
+      "e5-a"
+    ]
+  },
+  {
+    "q": "Audit desk location = hall a @ r2",
+    "a": "conflicting evidence",
+    "ids": [
+      "e5-b",
+      "e5-c"
+    ]
+  },
+  {
+    "q": "Audit desk location = hall b @ r2",
+    "a": "conflicting evidence",
+    "ids": [
+      "e5-b",
+      "e5-c"
+    ]
+  },
+  {
+    "q": "Audit desk location = hall a @ r3",
+    "a": null,
+    "ids": []
+  }
+]

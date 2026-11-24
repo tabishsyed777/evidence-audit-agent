@@ -1,0 +1,18 @@
+[
+  [
+    "audit archive window = 999 years @ r2",
+    "conflicting evidence"
+  ],
+  [
+    "audit renewal month = january @ r1",
+    "contradicted"
+  ],
+  [
+    "audit unknown = june @ r1",
+    null
+  ],
+  [
+    "audit file quota = 2 GB @ R1",
+    "supported"
+  ]
+]

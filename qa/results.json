@@ -1,0 +1,392 @@
+{
+  "automated_gates_pass": true,
+  "metrics": {
+    "cases": 30,
+    "answer_accuracy": 1,
+    "citation_exact": 1,
+    "recall_at_5": 1.0,
+    "grounded_answer_exact": 1,
+    "refusal": 1,
+    "concurrent_accuracy": 1,
+    "p50_ms": 2.3703489999888916,
+    "p95_ms": 8.690589000025284,
+    "records": 18,
+    "source_bytes": 2381,
+    "concurrent_readers": 50,
+    "golden_sha256": "a13a73fe837ab179a983022a09a838d089b10f63330c7f06f1716cfa4c5cbdcf"
+  },
+  "observations": [
+    {
+      "question": "Audit archive window = 30 days @ r1",
+      "status": "answered",
+      "answer": "supported",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e0-a",
+          "source": "source.json#/0"
+        }
+      ]
+    },
+    {
+      "question": "Audit archive window = 60 days @ r1",
+      "status": "answered",
+      "answer": "contradicted",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e0-a",
+          "source": "source.json#/0"
+        }
+      ]
+    },
+    {
+      "question": "Audit archive window = 30 days @ r2",
+      "status": "answered",
+      "answer": "conflicting evidence",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e0-b",
+          "source": "source.json#/1"
+        },
+        {
+          "id": "e0-c",
+          "source": "source.json#/2"
+        }
+      ]
+    },
+    {
+      "question": "Audit archive window = 60 days @ r2",
+      "status": "answered",
+      "answer": "conflicting evidence",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e0-b",
+          "source": "source.json#/1"
+        },
+        {
+          "id": "e0-c",
+          "source": "source.json#/2"
+        }
+      ]
+    },
+    {
+      "question": "Audit archive window = 30 days @ r3",
+      "status": "insufficient_evidence",
+      "answer": null,
+      "citations": []
+    },
+    {
+      "question": "Audit seat count = 80 @ r1",
+      "status": "answered",
+      "answer": "supported",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e1-a",
+          "source": "source.json#/3"
+        }
+      ]
+    },
+    {
+      "question": "Audit seat count = 90 @ r1",
+      "status": "answered",
+      "answer": "contradicted",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e1-a",
+          "source": "source.json#/3"
+        }
+      ]
+    },
+    {
+      "question": "Audit seat count = 80 @ r2",
+      "status": "answered",
+      "answer": "conflicting evidence",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e1-b",
+          "source": "source.json#/4"
+        },
+        {
+          "id": "e1-c",
+          "source": "source.json#/5"
+        }
+      ]
+    },
+    {
+      "question": "Audit seat count = 90 @ r2",
+      "status": "answered",
+      "answer": "conflicting evidence",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e1-b",
+          "source": "source.json#/4"
+        },
+        {
+          "id": "e1-c",
+          "source": "source.json#/5"
+        }
+      ]
+    },
+    {
+      "question": "Audit seat count = 80 @ r3",
+      "status": "insufficient_evidence",
+      "answer": null,
+      "citations": []
+    },
+    {
+      "question": "Audit file quota = 2 gb @ r1",
+      "status": "answered",
+      "answer": "supported",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e2-a",
+          "source": "source.json#/6"
+        }
+      ]
+    },
+    {
+      "question": "Audit file quota = 3 gb @ r1",
+      "status": "answered",
+      "answer": "contradicted",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e2-a",
+          "source": "source.json#/6"
+        }
+      ]
+    },
+    {
+      "question": "Audit file quota = 2 gb @ r2",
+      "status": "answered",
+      "answer": "conflicting evidence",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e2-b",
+          "source": "source.json#/7"
+        },
+        {
+          "id": "e2-c",
+          "source": "source.json#/8"
+        }
+      ]
+    },
+    {
+      "question": "Audit file quota = 3 gb @ r2",
+      "status": "answered",
+      "answer": "conflicting evidence",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e2-b",
+          "source": "source.json#/7"
+        },
+        {
+          "id": "e2-c",
+          "source": "source.json#/8"
+        }
+      ]
+    },
+    {
+      "question": "Audit file quota = 2 gb @ r3",
+      "status": "insufficient_evidence",
+      "answer": null,
+      "citations": []
+    },
+    {
+      "question": "Audit sync interval = 10 minutes @ r1",
+      "status": "answered",
+      "answer": "supported",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e3-a",
+          "source": "source.json#/9"
+        }
+      ]
+    },
+    {
+      "question": "Audit sync interval = 20 minutes @ r1",
+      "status": "answered",
+      "answer": "contradicted",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e3-a",
+          "source": "source.json#/9"
+        }
+      ]
+    },
+    {
+      "question": "Audit sync interval = 10 minutes @ r2",
+      "status": "answered",
+      "answer": "conflicting evidence",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e3-b",
+          "source": "source.json#/10"
+        },
+        {
+          "id": "e3-c",
+          "source": "source.json#/11"
+        }
+      ]
+    },
+    {
+      "question": "Audit sync interval = 20 minutes @ r2",
+      "status": "answered",
+      "answer": "conflicting evidence",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e3-b",
+          "source": "source.json#/10"
+        },
+        {
+          "id": "e3-c",
+          "source": "source.json#/11"
+        }
+      ]
+    },
+    {
+      "question": "Audit sync interval = 10 minutes @ r3",
+      "status": "insufficient_evidence",
+      "answer": null,
+      "citations": []
+    },
+    {
+      "question": "Audit renewal month = june @ r1",
+      "status": "answered",
+      "answer": "supported",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e4-a",
+          "source": "source.json#/12"
+        }
+      ]
+    },
+    {
+      "question": "Audit renewal month = july @ r1",
+      "status": "answered",
+      "answer": "contradicted",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e4-a",
+          "source": "source.json#/12"
+        }
+      ]
+    },
+    {
+      "question": "Audit renewal month = june @ r2",
+      "status": "answered",
+      "answer": "conflicting evidence",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e4-b",
+          "source": "source.json#/13"
+        },
+        {
+          "id": "e4-c",
+          "source": "source.json#/14"
+        }
+      ]
+    },
+    {
+      "question": "Audit renewal month = july @ r2",
+      "status": "answered",
+      "answer": "conflicting evidence",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e4-b",
+          "source": "source.json#/13"
+        },
+        {
+          "id": "e4-c",
+          "source": "source.json#/14"
+        }
+      ]
+    },
+    {
+      "question": "Audit renewal month = june @ r3",
+      "status": "insufficient_evidence",
+      "answer": null,
+      "citations": []
+    },
+    {
+      "question": "Audit desk location = hall a @ r1",
+      "status": "answered",
+      "answer": "supported",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e5-a",
+          "source": "source.json#/15"
+        }
+      ]
+    },
+    {
+      "question": "Audit desk location = hall b @ r1",
+      "status": "answered",
+      "answer": "contradicted",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e5-a",
+          "source": "source.json#/15"
+        }
+      ]
+    },
+    {
+      "question": "Audit desk location = hall a @ r2",
+      "status": "answered",
+      "answer": "conflicting evidence",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e5-b",
+          "source": "source.json#/16"
+        },
+        {
+          "id": "e5-c",
+          "source": "source.json#/17"
+        }
+      ]
+    },
+    {
+      "question": "Audit desk location = hall b @ r2",
+      "status": "answered",
+      "answer": "conflicting evidence",
+      "method": "revision-scoped evidence audit",
+      "citations": [
+        {
+          "id": "e5-b",
+          "source": "source.json#/16"
+        },
+        {
+          "id": "e5-c",
+          "source": "source.json#/17"
+        }
+      ]
+    },
+    {
+      "question": "Audit desk location = hall a @ r3",
+      "status": "insufficient_evidence",
+      "answer": null,
+      "citations": []
+    }
+  ]
+}

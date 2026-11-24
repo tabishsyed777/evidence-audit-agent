@@ -1,0 +1,26 @@
+{
+  "coverage_in_process_main_thread": {
+    "core.py": {
+      "hit": 44,
+      "executable": 84,
+      "fraction": 0.524
+    },
+    "common.py": {
+      "hit": 3,
+      "executable": 6,
+      "fraction": 0.5
+    },
+    "domain.py": {
+      "hit": 13,
+      "executable": 20,
+      "fraction": 0.65
+    }
+  },
+  "scale_records": 1818,
+  "scale_exact_answer_and_citations": 1.0,
+  "scale_p95_ms": 2.56966699998884,
+  "peak_traced_bytes_during_validation_and_queries": 178648,
+  "scale_elapsed_seconds": 0.0834139009999717,
+  "tests_run": 12,
+  "skips": 0
+}
